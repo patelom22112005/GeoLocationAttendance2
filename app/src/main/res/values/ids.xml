@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="txtLocation" type="id" />
+    <item name="btnGetLocation" type="id" />
+    <item name="btnMarkAttendance" type="id" />
+</resources>
